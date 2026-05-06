@@ -1,0 +1,55 @@
+# Build outputs
+build/
+out/
+bin/
+obj/
+
+# Compiled objects and libraries
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+a.out
+
+# CUDA compiler outputs and intermediates
+*.ptx
+*.cubin
+*.fatbin
+*.sass
+*.gpu
+*.nvvm
+*.cudafe*
+
+# CMake and generated build metadata
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Profiling and benchmark artifacts
+*.nsys-rep
+*.qdrep
+*.nvvp
+profile/
+profiles/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Python helper artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
